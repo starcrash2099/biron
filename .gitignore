@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Large/Master directories (temp artifacts)
+NeMo-main/
+spaCy-master/
+
+# Env & Secrets
+.env
+.env.local
+
+# Vercel
+.vercel
+
+# IDEs
+.vscode/
+.idea/
+
+# Data & Temp
+data/
+*.log
